@@ -1,0 +1,12 @@
+{
+  "hotspots": [],
+  "pollSeconds": 5,
+  "pauseWindowsUpdate": true,
+  "blockStoreAutoUpdates": true,
+  "blockedServices": [
+    "wuauserv",
+    "DoSvc",
+    "UsoSvc"
+  ],
+  "blockedPrograms": []
+}
